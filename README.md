@@ -1,10 +1,10 @@
-# 🐦 Twitter Social — Modern Twitter lookalike social media
+# 🐦 Twitter Social-X — Modern Twitter lookalike social media
 
 A full-stack social media web application inspired by Twitter/X, built with **Next.js, TypeScript, Tailwind CSS, and Firebase**.
 
 The application provides authentication, real-time social interactions, tweets, profiles, followers, likes, retweets, replies, bookmarks, notifications, and more.
 
-> 🚀 **Live Demo:** https://YOUR-VERCEL-DOMAIN.vercel.app
+> 🚀 **Live Demo:** https://twitter-social-two.vercel.app/
 
 > 📦 **GitHub:** https://github.com/Alimul-Islam-Eram-Khan/twitter-social
 
