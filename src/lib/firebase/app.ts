@@ -1,4 +1,4 @@
-import { initializeApp } from 'firebase/app';
+import { getApps, initializeApp } from 'firebase/app';
 import { getAuth, connectAuthEmulator } from 'firebase/auth';
 import { getFirestore, connectFirestoreEmulator } from 'firebase/firestore';
 import { getStorage, connectStorageEmulator } from 'firebase/storage';
@@ -20,7 +20,10 @@ type Firebase = {
 };
 
 function initialize(): Firebase {
-  const firebaseApp = initializeApp(getFirebaseConfig());
+  const firebaseApp =
+    getApps().length > 0
+      ? getApps()[0]
+      : initializeApp(getFirebaseConfig());
 
   const auth = getAuth(firebaseApp);
   const storage = getStorage(firebaseApp);
@@ -37,7 +40,10 @@ function connectToEmulator({
   functions,
   firebaseApp
 }: Firebase): Firebase {
-  connectAuthEmulator(auth, 'http://localhost:9099', { disableWarnings: true });
+  connectAuthEmulator(auth, 'http://localhost:9099', {
+    disableWarnings: true
+  });
+
   connectStorageEmulator(storage, 'localhost', 9199);
   connectFirestoreEmulator(firestore, 'localhost', 8080);
   connectFunctionsEmulator(functions, 'localhost', 5001);
