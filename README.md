@@ -1,48 +1,135 @@
-<br />
+# 🐦 Twitter Social — Modern Twitter lookalike social media
 
-![](/.github/assets/presentation.png)
+A full-stack social media web application inspired by Twitter/X, built with **Next.js, TypeScript, Tailwind CSS, and Firebase**.
 
-<p align="center">
-  Twitter clone built in Next.js + TypeScript + Tailwind CSS using Cloud Firestore and Storage
-</p>
+The application provides authentication, real-time social interactions, tweets, profiles, followers, likes, retweets, replies, bookmarks, notifications, and more.
 
-## Notice ⚠️
+> 🚀 **Live Demo:** https://YOUR-VERCEL-DOMAIN.vercel.app
 
-Please note that this repository is now archived. This project was built as an incredible learning frontend experience, but my focus has since shifted to other work and newer projects.
+> 📦 **GitHub:** https://github.com/Alimul-Islam-Eram-Khan/twitter-social
 
-The live site will remain available for an undisclosed amount of time, provided it does not exceed the free usage tier on GCP/Firebase. Thank you to everyone who checked it out!
+---
 
-## Preview 🎬
+## ✨ Features
 
-https://user-images.githubusercontent.com/55032197/201472767-9db0177a-79b5-4913-8666-1744102b0ad7.mp4
+### 🔐 Authentication
+- Google authentication using Firebase Authentication
+- User registration and login
+- Persistent authentication sessions
+- Protected application routes
 
-## Features ✨
+### 📝 Tweets
+- Create tweets
+- Delete tweets
+- Reply to tweets
+- Like and unlike tweets
+- Retweet and undo retweets
+- Bookmark tweets
+- Pin tweets
+- Real-time tweet updates
 
-- Authentication with Firebase Authentication
-- Strongly typed React components with TypeScript
-- Users can add tweets, like, retweet, and reply
-- Users can delete tweets, add a tweet to bookmarks, and pin their tweet
-- Users can add images and GIFs to tweet
-- Users can follow and unfollow other users
-- Users can see their and other followers and the following list
-- Users can see all users and the trending list
-- Realtime update likes, retweets, and user profile
-- Realtime trending data from Twitter API
-- User can edit their profile
-- Responsive design for mobile, tablet, and desktop
-- Users can customize the site color scheme and color background
-- All images uploads are stored on Firebase Cloud Storage
+### 👤 User Profiles
+- Create and edit profiles
+- Profile pictures
+- Cover images
+- User bio
+- Followers and following
+- Follow and unfollow users
+- View other users' profiles
 
-## Tech 🛠
+### 🔔 Notifications
+- Real-time notifications
+- Like notifications
+- Retweet notifications
+- Reply notifications
+- Follow notifications
 
-- [Next.js](https://nextjs.org)
-- [TypeScript](https://www.typescriptlang.org)
-- [Tailwind CSS](https://tailwindcss.com)
-- [Firebase](https://firebase.google.com)
-- [SWR](https://swr.vercel.app)
-- [Headless UI](https://headlessui.com)
-- [React Hot Toast](https://react-hot-toast.com)
-- [Framer Motion](https://framer.com)
+### 🔥 Trending & Discovery
+- Trending topics
+- User discovery
+- Search and explore functionality
+- Twitter API integration support
+
+### 🎨 UI / UX
+- Responsive design
+- Mobile, tablet, and desktop support
+- Customizable color themes
+- Customizable background
+- Smooth animations
+- Toast notifications
+- Modern Twitter/X-inspired interface
+
+### 🗄️ Firebase
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Storage
+- Firebase Emulator support for local development
+- Firestore security rules
+- Firestore indexes
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend / Cloud
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Storage
+- Firebase Cloud Functions
+
+### Libraries
+- SWR
+- Headless UI
+- Framer Motion
+- React Hot Toast
+- Jest
+
+### Development Tools
+- Git
+- GitHub
+- Firebase CLI
+- Vercel
+- ESLint
+- Prettier
+
+---
+
+## 📂 Project Structure
+
+```text
+twitter-social/
+│
+├── .github/
+│   └── workflows/
+│
+├── functions/
+│   └── Firebase Cloud Functions
+│
+├── public/
+│   └── Static assets
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── lib/
+│   │   └── firebase/
+│   └── ...
+│
+├── firestore.indexes.json
+├── firestore.rules
+├── storage.rules
+├── firebase.json
+├── next.config.js
+├── package.json
+├── tailwind.config.js
+├── tsconfig.json
+└── README.md
 
 ## Development 💻
 
@@ -51,7 +138,7 @@ Here are the steps to run the project locally.
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/ccrsxx/twitter-clone.git
+   git clone https://github.com/Alimul-Islam-Eram-Khan/twitter-social.git
    ```
 
 1. Install dependencies
